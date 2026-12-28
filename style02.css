@@ -152,10 +152,8 @@
 .dark-frame.fa-dark-editable .d-image-01{grid-column:span 4}.dark-frame.fa-dark-editable .d-image-02{grid-column:span 2}
 .dark-frame.fa-dark-editable .dark-textquote,.dark-frame.fa-dark-editable .dark-textquote-02{margin:7px 0;font-size:13px;overflow-wrap:anywhere}
 .dark-frame.fa-dark-editable .dark-content-text{max-width:none;overflow-wrap:anywhere;word-break:break-word;text-align:justify;line-height:1.8}
-.dark-frame.fa-dark-editable .dark-content-text :is(b,strong,[style*="font-weight:bold" i],[style*="font-weight: bold" i]){color:var(--border,#9b0000)!important}
 .dark-frame.fa-dark-editable .dark-content-text img{max-width:100%;height:auto}
 .dark-frame.fa-dark-editable .dark-box-02{justify-content:flex-end;gap:8px;margin-top:22px}
 .dark-frame.fa-dark-editable .dark-remark{max-width:100%;margin:0;padding:6px 15px;overflow-wrap:anywhere}
-.dark-frame.fa-dark-editable .dark-account{font:500 11px/1.5 'Bai Jamjuree',sans-serif;letter-spacing:1px;color:var(--textst);margin-top:12px;text-align:right}
 @media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-vamp>.fa-original-credit{transition:none}}
 
