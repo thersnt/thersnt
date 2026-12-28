@@ -371,9 +371,7 @@
 .gjn-editable .gjn-input-review{color:var(--ink,#22007c);height:auto;flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--gjn-line-color) transparent;line-height:1.65;font-size:13px;font-weight:400;padding-right:6px}
 .gjn-editable .gjn-input-review::-webkit-scrollbar{width:4px}
 .gjn-editable .gjn-input-review::-webkit-scrollbar-track{background:transparent}
-.gjn-editable .gjn-input-review :is(b,strong,[style*="font-weight:bold" i],[style*="font-weight: bold" i]){color:var(--gjn-line-color)!important}
 .gjn-editable .gjn-input-review img{max-width:100%;height:auto}
-.gjn-editable .gjn-footer{color:var(--nameColor,#ff5ebb);border-color:var(--nameColor,#ff5ebb);margin:14px 0 0;padding-top:10px;font-size:12px}
 @container (max-width:480px){.gjn-editable .gjn-container{grid-template-columns:1fr;height:auto;gap:12px;padding:20px 14px 14px}.gjn-editable .gjn-image-box{width:100%;height:auto;aspect-ratio:16/10}.gjn-editable .gjn-content-box{height:auto;overflow:visible}.gjn-editable .gjn-scroll-group{overflow:visible;min-height:0}.gjn-editable .gjn-input-review{min-height:80px;max-height:none;overflow:visible;padding:0}.gjn-editable .gjn-title-h1{font-size:clamp(16px,5cqi,25px)}}
 @media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-game>.fa-original-credit{transition:none}}
 
