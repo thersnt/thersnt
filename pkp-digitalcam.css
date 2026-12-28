@@ -42,3 +42,29 @@
  .pkp-cam-container .pkp-cam-spark{font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){.pkp-cam-container .pkp-cam-dot{animation:none}}
+
+/* Unified editor template. Choose #F7F2E9 or #141414 in its --paper color field.
+   Dark mode is transparent on the roleplay board. Old templates are unaffected. */
+.pkp-cam-container.pkp-cam-themeable {
+  --accent:var(--light-accent,#A81016);
+  --ink:var(--light-ink,#262323);
+  --frame:var(--light-frame,#FFF9EE);
+}
+.pkp-cam-container.pkp-cam-themeable:is(
+  [data-theme="dark" i],
+  [style*="--paper:#141414" i],
+  [style*="--paper: #141414" i],
+  [style*="--paper:#141414ff" i],
+  [style*="--paper: #141414ff" i],
+  [style*="--paper:rgb(20,20,20)" i],
+  [style*="--paper: rgb(20,20,20)" i],
+  [style*="--paper:rgb(20, 20, 20)" i],
+  [style*="--paper: rgb(20, 20, 20)" i],
+  [style*="--paper:transparent" i],
+  [style*="--paper: transparent" i]
+) {
+  --accent:var(--dark-accent,#ED363D);
+  --ink:var(--dark-ink,#F7F2E9);
+  --frame:var(--dark-frame,#363033);
+  background:transparent;
+}
