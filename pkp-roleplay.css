@@ -354,3 +354,10 @@
   background: transparent;
   border: 1px solid var(--soft);
 }
+
+/* Fallenangel creator credit: reveal under the roleplay only on hover. */
+.fa-credit-wrap.fa-credit-music{box-sizing:border-box;display:block;width:100%;max-width:580px;margin:25px auto;text-align:center}
+.fa-credit-wrap.fa-credit-music > .pov-pumpkin{margin:0 auto!important}
+.fa-credit-wrap.fa-credit-music > .fa-original-credit{display:block;font:500 10px/1.5 'Outfit',sans-serif;letter-spacing:.45px;color:#a3a3a3;text-shadow:0 1px 2px #0006;text-align:center;padding:4px 0;opacity:0;transition:opacity .22s ease;white-space:nowrap}
+.fa-credit-wrap.fa-credit-music:hover > .fa-original-credit,.fa-credit-wrap.fa-credit-music:focus-within > .fa-original-credit{opacity:1}
+@media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-music > .fa-original-credit{transition:none}}
