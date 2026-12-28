@@ -229,3 +229,8 @@
 .fa-credit-wrap.fa-credit-ks2>.fa-original-credit{display:block;color:#a3a3a3;font:400 10px/1.5 "Thasadith",sans-serif;text-align:center;padding:4px 0;opacity:0;transition:opacity .22s ease}
 .fa-credit-wrap.fa-credit-ks2:hover>.fa-original-credit,.fa-credit-wrap.fa-credit-ks2:focus-within>.fa-original-credit{opacity:1}
 @media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-ks2>.fa-original-credit{transition:none}}
+
+/* The original paper PNG has transparent torn edges: preserve them. */
+.fa-ks2-editable .ks2-letter{isolation:isolate;background-image:none;background-color:transparent}
+.fa-ks2-editable .ks2-letter::before{content:"";position:absolute;inset:0;z-index:-1;background-image:var(--ks2-paper-image,none);background-size:100% 100%;background-repeat:no-repeat;background-position:center;filter:var(--ks2-paper-filter,none);pointer-events:none}
+.fa-ks2-editable .ks2-letter-inner{position:relative;z-index:1}
