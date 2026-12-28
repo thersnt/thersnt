@@ -138,3 +138,24 @@
     padding-bottom: 3px;
     padding-top: 3px;
 }
+
+/* Editor version: safe responsive alternating photo grid and flexible text. */
+.fa-credit-wrap.fa-credit-vamp{box-sizing:border-box;width:100%;max-width:700px;margin:10px auto;text-align:center}
+.fa-credit-wrap.fa-credit-vamp>.dark-frame{margin:0 auto!important}
+.fa-credit-wrap.fa-credit-vamp>.fa-original-credit{display:block;font:400 10px/1.5 'Bai Jamjuree',sans-serif;letter-spacing:.4px;color:#a3a3a3;text-shadow:0 1px 2px #0006;text-align:center;padding:4px 0;opacity:0;transition:opacity .22s ease}
+.fa-credit-wrap.fa-credit-vamp:hover>.fa-original-credit,.fa-credit-wrap.fa-credit-vamp:focus-within>.fa-original-credit{opacity:1}
+.dark-frame.fa-dark-editable{padding:clamp(18px,5%,40px);container-type:inline-size;overflow:hidden}
+.dark-frame.fa-dark-editable .d-decorate{width:50px;height:50px;object-fit:contain;margin:0 auto;display:block}
+.dark-frame.fa-dark-editable .dark-title{font-size:clamp(32px,10cqi,70px);line-height:1.18;margin:10px 0 17px;overflow-wrap:anywhere}
+.dark-frame.fa-dark-editable .dark-box{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;align-items:stretch}
+.dark-frame.fa-dark-editable .d-image-01,.dark-frame.fa-dark-editable .d-image-02{width:100%;max-width:none;height:clamp(85px,25cqi,160px);min-width:0;object-fit:cover;border-radius:7px}
+.dark-frame.fa-dark-editable .d-image-01{grid-column:span 4}.dark-frame.fa-dark-editable .d-image-02{grid-column:span 2}
+.dark-frame.fa-dark-editable .dark-textquote,.dark-frame.fa-dark-editable .dark-textquote-02{margin:7px 0;font-size:13px;overflow-wrap:anywhere}
+.dark-frame.fa-dark-editable .dark-content-text{max-width:none;overflow-wrap:anywhere;word-break:break-word;text-align:justify;line-height:1.8}
+.dark-frame.fa-dark-editable .dark-content-text :is(b,strong,[style*="font-weight:bold" i],[style*="font-weight: bold" i]){color:var(--border,#9b0000)!important}
+.dark-frame.fa-dark-editable .dark-content-text img{max-width:100%;height:auto}
+.dark-frame.fa-dark-editable .dark-box-02{justify-content:flex-end;gap:8px;margin-top:22px}
+.dark-frame.fa-dark-editable .dark-remark{max-width:100%;margin:0;padding:6px 15px;overflow-wrap:anywhere}
+.dark-frame.fa-dark-editable .dark-account{font:500 11px/1.5 'Bai Jamjuree',sans-serif;letter-spacing:1px;color:var(--textst);margin-top:12px;text-align:right}
+@media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-vamp>.fa-original-credit{transition:none}}
+
