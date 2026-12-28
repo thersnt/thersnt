@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+.pov-pumpkin,
+.pov-pumpkin * {
+  box-sizing: border-box;
+}
+
+.pov-pumpkin {
+  width: 100%;
+  max-width: 580px;
+  margin: 25px auto;
+  padding: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 15px/1.85 'Bai Jamjuree', sans-serif;
+  text-align: left;
+  overflow: hidden;
+}
+
+.pov-pumpkin .pkp-header {
+  position: relative;
+  padding: 0 3px 12px;
+}
+
+.pov-pumpkin .pkp-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--accent);
+  font: 700 12px/1.3 'Outfit', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.pov-pumpkin .pkp-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.pov-pumpkin .pkp-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.pov-pumpkin .pkp-name {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 5px 38px 0 0;
+}
+
+.pov-pumpkin .pkp-name strong {
+  color: var(--accent);
+  font: 800 clamp(27px, 6vw, 43px)/.98 'Outfit', sans-serif;
+  letter-spacing: -1.7px;
+}
+
+.pov-pumpkin .pkp-name em {
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.pov-pumpkin .pkp-star {
+  position: absolute;
+  right: 3px;
+  top: 0;
+  color: var(--accent);
+  font-size: 44px;
+  line-height: 1;
+  transform: rotate(12deg);
+}
+
+.pov-pumpkin .pkp-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.pov-pumpkin .pkp-photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  background: var(--soft);
+}
+
+.pov-pumpkin .pkp-player {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 10px;
+  padding: 13px 4px 17px;
+  color: var(--accent);
+  font-family: 'Outfit', sans-serif;
+}
+
+.pov-pumpkin .pkp-skip {
+  font-size: 16px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.pov-pumpkin .pkp-play {
+  display: flex;
+  flex: 0 0 31px;
+  height: 31px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--paper);
+  font-size: 14px;
+}
+
+.pov-pumpkin .pkp-time {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.pov-pumpkin .pkp-track {
+  position: relative;
+  flex: 1;
+  min-width: 20px;
+  height: 4px;
+  background: var(--soft);
+  border-radius: 100px;
+}
+
+.pov-pumpkin .pkp-track i {
+  position: absolute;
+  height: 4px;
+  width: var(--progress);
+  background: var(--accent);
+  border-radius: 100px;
+}
+
+.pov-pumpkin .pkp-track i::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  right: -5px;
+  top: -3px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.pov-pumpkin .pkp-heart {
+  font-size: 23px;
+  line-height: 1;
+}
+
+.pov-pumpkin .pkp-content {
+  padding: 9px 5px 22px;
+  font: 400 15px/1.85 'Bai Jamjuree', sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.pov-pumpkin .pkp-content p {
+  margin: 0 0 15px;
+}
+
+.pov-pumpkin .pkp-content p:last-child {
+  margin-bottom: 0;
+}
+
+.pov-pumpkin .pkp-content b,
+.pov-pumpkin .pkp-content strong {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.pov-pumpkin .pkp-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.pov-pumpkin .pkp-note-label {
+  background: var(--soft);
+  color: var(--accent);
+  padding: 2px 9px;
+  font: 600 11px/1.6 'Outfit', sans-serif;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.pov-pumpkin .pkp-note {
+  flex: 1;
+  min-width: 90px;
+}
+
+.pov-pumpkin .pkp-rule {
+  flex: 1;
+  height: 1px;
+  min-width: 20px;
+  background: var(--accent);
+  opacity: .45;
+}
+
+.pov-pumpkin .pkp-credit {
+  color: var(--accent);
+  font: italic 500 11px 'Outfit', sans-serif;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 420px) {
+  .pov-pumpkin { padding: 15px; }
+  .pov-pumpkin .pkp-player { gap: 6px; }
+  .pov-pumpkin .pkp-photos img { border-radius: 7px; }
+  .pov-pumpkin .pkp-content { padding: 8px 2px 19px; }
+}
+
+/* Heart — CSS-only, repeats each time the checkbox is toggled. */
+.pov-pumpkin .pkp-heart {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 27px;
+  height: 31px;
+  cursor: pointer;
+  overflow: visible;
+  isolation: isolate;
+  color: var(--accent);
+  -webkit-tap-highlight-color: transparent;
+}
+.pov-pumpkin .pkp-heart-toggle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 3;
+}
+.pov-pumpkin .pkp-heart-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  font-size: 25px;
+  font-family: Arial, "DejaVu Sans", sans-serif;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.3px var(--accent);
+  pointer-events: none;
+  transform-origin: center;
+}
+
+.pov-pumpkin .pkp-heart-pop {
+  position: absolute;
+  top: 1px;
+  left: 50%;
+  opacity: 0;
+  z-index: 2;
+  font: 700 var(--size) / 1 'Outfit', sans-serif;
+  color: var(--accent);
+  pointer-events: none;
+}
+.pov-pumpkin .pkp-pop-one { --dx: -28px; --dy: -46px; --r: -18deg; --size: 12px; --lag: 35ms; }
+.pov-pumpkin .pkp-pop-two { --dx: -9px; --dy: -58px; --r: 9deg; --size: 16px; --lag: 0ms; }
+.pov-pumpkin .pkp-pop-three { --dx: 12px; --dy: -39px; --r: 20deg; --size: 10px; --lag: 100ms; }
+.pov-pumpkin .pkp-pop-four { --dx: -34px; --dy: -26px; --r: -26deg; --size: 10px; --lag: 145ms; }
+/* Two animation names make both the 1st and 2nd tap replay. */
+.pov-pumpkin .pkp-heart-toggle:checked ~ .pkp-heart-icon {
+  animation: pkp-heart-beat-a .7s ease-in-out;
+}
+.pov-pumpkin .pkp-heart-toggle:not(:checked):focus ~ .pkp-heart-icon {
+  animation: pkp-heart-beat-b .7s ease-in-out;
+}
+
+
+.pov-pumpkin .pkp-heart-toggle:checked ~ .pkp-heart-pop {
+  animation: pkp-heart-float-a .9s ease-out var(--lag);
+}
+.pov-pumpkin .pkp-heart-toggle:not(:checked):focus ~ .pkp-heart-pop {
+  animation: pkp-heart-float-b .9s ease-out var(--lag);
+}
+.pov-pumpkin .pkp-heart-toggle:focus-visible ~ .pkp-heart-icon {
+  outline: 1px dashed var(--accent);
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+@keyframes pkp-heart-beat-a { 0%,100%{transform:scale(1);color:transparent} 15%{transform:scale(1.38);color:var(--accent)} 30%{transform:scale(.94);color:var(--accent)} 48%{transform:scale(1.22);color:var(--accent)} 70%{transform:scale(1);color:var(--accent)} 85%{color:transparent} }
+@keyframes pkp-heart-beat-b { 0%,100%{transform:scale(1);color:transparent} 15%{transform:scale(1.38);color:var(--accent)} 30%{transform:scale(.94);color:var(--accent)} 48%{transform:scale(1.22);color:var(--accent)} 70%{transform:scale(1);color:var(--accent)} 85%{color:transparent} }
+@keyframes pkp-heart-float-a { 0%{opacity:0;transform:translate(-50%,0) scale(.3)} 12%{opacity:1;transform:translate(-50%,-4px) scale(.8)} 60%{opacity:.9} 100%{opacity:0;transform:translate(calc(-50% + var(--dx)),var(--dy)) rotate(var(--r)) scale(1.1)} }
+@keyframes pkp-heart-float-b { 0%{opacity:0;transform:translate(-50%,0) scale(.3)} 12%{opacity:1;transform:translate(-50%,-4px) scale(.8)} 60%{opacity:.9} 100%{opacity:0;transform:translate(calc(-50% + var(--dx)),var(--dy)) rotate(var(--r)) scale(1.1)} }
+@media(prefers-reduced-motion:reduce) {
+  .pov-pumpkin .pkp-heart-icon, .pov-pumpkin .pkp-heart-icon::after, .pov-pumpkin .pkp-heart-pop {animation: none !important;}
+}
+
+/* Player visual: play/pause + progress, no audio or floating notes. */
+.pov-pumpkin .pkp-play {
+  position: relative;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.pov-pumpkin .pkp-play-toggle {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  margin: 0; opacity: 0; cursor: pointer; z-index: 2;
+}
+.pov-pumpkin .pkp-play-icon {pointer-events:none;}
+.pov-pumpkin .pkp-pause-icon {
+  display:none; width:12px; height:13px; position:relative;
+  pointer-events:none;
+}
+.pov-pumpkin .pkp-pause-icon::before,
+.pov-pumpkin .pkp-pause-icon::after {
+  content:'';position:absolute;top:0;width:4px;height:13px;
+  border-radius:1px;background:currentColor;
+}
+.pov-pumpkin .pkp-pause-icon::before {left:0}
+.pov-pumpkin .pkp-pause-icon::after {right:0}
+.pov-pumpkin .pkp-play-toggle:checked ~ .pkp-play-icon {display:none}
+.pov-pumpkin .pkp-play-toggle:checked ~ .pkp-pause-icon {display:block}
+.pov-pumpkin .pkp-play-toggle:focus-visible ~ .pkp-play-icon,
+.pov-pumpkin .pkp-play-toggle:focus-visible ~ .pkp-pause-icon {outline:1px dashed currentColor;outline-offset:4px;}
+.pov-pumpkin .pkp-track i {
+  animation: pkp-progress-loop var(--play-duration, 25s) linear infinite;
+  animation-play-state: paused;
+}
+.pov-pumpkin .pkp-player:has(.pkp-play-toggle:checked) .pkp-track i {animation-play-state: running}
+@keyframes pkp-progress-loop { from {width:var(--progress)} to {width:100%} }
+@media(prefers-reduced-motion:reduce) {
+  .pov-pumpkin .pkp-track i {animation: none !important;}
+}
+ 
+/* Transparent dark variant */
+.pov-pumpkin.pkp-dark .pkp-play { color: #FFFFFF; }
+.pov-pumpkin.pkp-dark .pkp-note-label {
+  background: transparent;
+  border: 1px solid var(--soft);
+}
