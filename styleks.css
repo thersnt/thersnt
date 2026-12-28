@@ -107,3 +107,25 @@
   padding: 50px;
   }
 }
+
+
+/* Responsive private template, including touch-accessible reveal. */
+.fa-credit-wrap.fa-credit-ks{display:block;width:100%;max-width:750px;margin:20px auto;text-align:center}
+.fa-credit-wrap.fa-credit-ks>.ks-frame{margin:0 auto!important}
+.fa-credit-wrap.fa-credit-ks>.fa-original-credit{display:block;font:400 10px/1.5 'Pridi',serif;letter-spacing:.35px;color:#a3a3a3;padding:4px 0;opacity:0;transition:opacity .22s ease;text-align:center}
+.fa-credit-wrap.fa-credit-ks:hover>.fa-original-credit,.fa-credit-wrap.fa-credit-ks:focus-within>.fa-original-credit{opacity:1}
+.ks-frame.ks-editable,.ks-frame.ks-editable *{box-sizing:border-box}
+.ks-frame.ks-editable{padding:clamp(12px,5%,32px);width:100%;container-type:inline-size}
+.ks-editable .ks-image-box{max-width:none;position:relative}
+.ks-editable .ks-main-image{display:block;height:auto;aspect-ratio:4/5;max-height:740px;object-fit:cover;width:100%}
+.ks-editable .ks-thumbnails-overlay{left:clamp(7px,2%,15px);bottom:clamp(10px,4%,28px);gap:7px}
+.ks-editable .ks-thumb-img{width:clamp(64px,23cqi,168px);height:auto;aspect-ratio:4/3;border-color:var(--ks-border);border-radius:7px}
+.ks-editable .ks-overlay-text{padding:clamp(14px,6%,32px);gap:12px;opacity:0;overflow:auto;scrollbar-width:none}
+.ks-editable .ks-overlay-text::-webkit-scrollbar{display:none}
+.ks-editable .ks-image-box:hover .ks-overlay-text,.ks-editable .ks-image-box:focus-within .ks-overlay-text{opacity:1}
+.ks-editable .ks-profile{margin:0;flex-shrink:0;width:clamp(60px,16cqi,110px);height:clamp(60px,16cqi,110px);border-color:var(--ks-border)}
+.ks-editable .ks-desc{font-size:clamp(14px,3.1cqi,20px);margin:0;overflow-wrap:anywhere}
+.ks-editable .ks-title{font-size:clamp(26px,8cqi,65px);line-height:1.2;overflow-wrap:anywhere}
+.ks-editable .ks-desc img{max-width:100%;height:auto}
+@media(hover:none){.ks-editable .ks-image-box .ks-overlay-text{position:relative;opacity:1;background:#1b1b1b;margin-top:10px}.ks-editable .ks-thumbnails-overlay{bottom:auto;top:12px}}
+
