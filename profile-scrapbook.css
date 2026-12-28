@@ -7,9 +7,9 @@
 .faprof .faprof-gingham-top{width:48%;right:-3%;top:-2%;z-index:1}
 .faprof .faprof-gingham-bottom{width:57%;left:-3%;bottom:-4%;transform:rotate(180deg);z-index:1}
 .faprof .faprof-basket{width:56.5%;left:14%;top:-5%;transform:rotate(90deg);z-index:2}
-.faprof .faprof-identity{position:absolute;left:16%;top:11.1%;width:54%;z-index:3;text-align:center;line-height:1.05;transform:rotate(-2deg);color:var(--nameColor);text-shadow:1px 1px 3px #560507,0 2px 4px #270000}
-.faprof .faprof-identity-name{font:700 34px/1.05 'Lilita One','Arial Rounded MT Bold','DM Sans',sans-serif;font-size:clamp(18px,8.15cqw,74px);letter-spacing:-.6px;-webkit-text-stroke:.25px currentColor;overflow-wrap:anywhere}
-.faprof .faprof-identity-sub{margin-top:7px;font:700 10px/1.25 'DM Sans',sans-serif;font-size:clamp(8px,2.7cqw,11px);letter-spacing:.8px;color:var(--accent)}
+.faprof .faprof-identity{position:absolute;left:43%;top:14.2%;width:54%;z-index:3;text-align:center;line-height:1.05;transform:translate(-50%,-50%);color:var(--nameColor);text-shadow:1px 1px 3px #560507,0 2px 4px #270000}
+.faprof .faprof-identity-name{font:700 34px/1.02 Georgia,'Times New Roman',serif;font-size:clamp(14px,8.1cqw,57px);letter-spacing:0;overflow-wrap:anywhere}
+.faprof .faprof-identity-sub{margin-top:1.8cqw;font:800 12px/1.2 'DM Sans',Arial,sans-serif;font-size:clamp(8px,3.45cqw,24px);letter-spacing:.04em;color:inherit;overflow-wrap:anywhere}
 .faprof .faprof-notebook{width:154%;left:-27%;top:31.5%;transform:rotate(-3deg);z-index:2}
 .faprof .faprof-postcard{width:50%;left:-12%;top:42%;transform:rotate(-90deg);z-index:3}
 .faprof .faprof-receipt{width:22%;left:35%;top:48%;transform:rotate(-8deg);z-index:4}
@@ -49,7 +49,7 @@
 .faprof .faprof-photo{width:84.4%!important;height:28.6%!important;overflow:hidden!important}
 .faprof .faprof-photo-layer{position:absolute!important;display:block!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important}
 .faprof .faprof-identity{margin:0!important;padding:0!important}
-.faprof .faprof-identity-name{margin:0!important;padding:0!important;font-size:clamp(18px,8.15cqw,74px)!important}
+.faprof .faprof-identity-name{margin:0!important;padding:0!important;font-size:clamp(14px,8.1cqw,57px)!important}
 .faprof .faprof-gingham-top{width:48%!important;aspect-ratio:603/800!important}
 .faprof .faprof-gingham-bottom{width:57%!important;aspect-ratio:603/800!important}
 .faprof .faprof-notebook{width:154%!important;aspect-ratio:519/361!important}
