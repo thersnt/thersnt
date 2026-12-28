@@ -173,10 +173,21 @@
   margin-bottom: 0;
 }
 
-.pov-pumpkin .pkp-content b,
-.pov-pumpkin .pkp-content strong {
+/* MyBB renders [b] as a span with an inline font-weight, not always <b>. */
+.pov-pumpkin .pkp-content :is(b, strong, :is(span, div, p)[style*="font-weight:bold" i],
+  :is(span, div, p)[style*="font-weight: bold" i],
+  :is(span, div, p)[style*="font-weight:bolder" i],
+  :is(span, div, p)[style*="font-weight: bolder" i],
+  :is(span, div, p)[style*="font-weight:700" i],
+  :is(span, div, p)[style*="font-weight: 700" i],
+  :is(span, div, p)[style*="font-weight:800" i],
+  :is(span, div, p)[style*="font-weight: 800" i],
+  :is(span, div, p)[style*="font-weight:900" i],
+  :is(span, div, p)[style*="font-weight: 900" i],
+  :is(span, div, p)[style*="font-weight:600" i],
+  :is(span, div, p)[style*="font-weight: 600" i]) {
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent, #C10300) !important;
 }
 
 .pov-pumpkin .pkp-footer {
