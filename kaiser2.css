@@ -190,3 +190,42 @@
 }
 
 
+
+
+/* fallenangel Vintage editor — responsive collage, original decorations and hover credit. */
+.ks2-frame.fa-ks2-editable,.ks2-frame.fa-ks2-editable *{box-sizing:border-box}
+.ks2-frame.fa-ks2-editable{max-width:800px;width:100%;padding:0;margin:0 auto;position:relative;overflow:hidden;container-type:inline-size}
+.fa-ks2-editable .ks2-container{width:100%;height:auto;min-height:620px;aspect-ratio:4/5;margin:0;overflow:hidden}
+.fa-ks2-editable .ks2-letter{top:1%;left:7.5%;width:67.5%;height:98%;padding:0;background-color:var(--ks2-paper,#e7dbc4);background-size:100% 100%;background-position:center;position:absolute;display:flex;flex-direction:column;overflow:hidden}
+.fa-ks2-editable .ks2-letter-inner{display:flex;flex:1;min-height:0;margin:0;padding:18% 9% 10%;height:auto;gap:5px}
+.fa-ks2-editable .ks2-logo{width:29%;max-width:120px;height:auto;max-height:95px;object-fit:contain;margin:0 auto 6%;flex:0 0 auto}
+.fa-ks2-editable .ks2-date{font-size:clamp(21px,4vw,30px);color:var(--ks2-ink,#30251b);margin:0 0 2%;overflow-wrap:anywhere;line-height:1.1;flex:0 0 auto}
+.fa-ks2-editable .ks2-letter-content{color:var(--ks2-ink,#30251b);font-size:clamp(14px,2.3vw,17px);line-height:1.65;height:auto;min-height:90px;flex:1 1 auto;overflow:auto;scrollbar-width:none;padding:0 5% 0 0;overflow-wrap:anywhere}
+.fa-ks2-editable .ks2-letter-content::-webkit-scrollbar{display:none}
+.fa-ks2-editable .ks2-letter-content img{max-width:100%;height:auto}
+.fa-ks2-editable .ks2-signature-block{flex:0 0 auto;color:var(--ks2-ink,#30251b);margin:5% 5% 0 0;overflow-wrap:anywhere}
+.fa-ks2-editable .ks2-remark{font-size:clamp(14px,2.5vw,18px)}
+.fa-ks2-editable .ks2-signature{font-size:clamp(23px,5vw,40px);line-height:1.1;margin:3px 0 0}
+.fa-ks2-editable .ks2-postcard{top:-9%;right:13.75%;width:47.5%}
+.fa-ks2-editable .ks2-photo{top:12%;right:22.5%;width:16.25%;height:16.1%;border-color:var(--ks2-edge,#fff);border-width:3px;border-bottom-width:12px}
+.fa-ks2-editable .ks2-clip{top:8%;right:35%;width:5%}
+.fa-ks2-editable .ks2-clock{bottom:5.8%;left:2.8%;width:17.5%}
+.fa-ks2-editable .ks2-back-paper{bottom:-1%;left:3.1%;width:60%}
+.fa-ks2-editable .ks2-back-letter{bottom:-12%;left:-2.1%;width:56.25%}
+.fa-ks2-editable .ks2-leaf{right:12.5%;bottom:33%;width:20%}
+.fa-ks2-editable .ks2-london{right:6.8%;bottom:12%;width:22.5%;height:26%;border:4px solid var(--ks2-edge,#fff)}
+@container (max-width:480px){
+ .fa-ks2-editable .ks2-container{min-height:580px;aspect-ratio:auto}
+ .fa-ks2-editable .ks2-letter{left:4%;width:75%;height:98%}
+ .fa-ks2-editable .ks2-letter-inner{padding:17% 8% 12%}
+ .fa-ks2-editable .ks2-photo{top:10%;right:9%;width:19%;height:14%}
+ .fa-ks2-editable .ks2-clip{top:8%;right:24%}
+ .fa-ks2-editable .ks2-london{right:2%;width:21%;height:19%;bottom:9%}
+ .fa-ks2-editable .ks2-leaf{right:3%;width:16%;bottom:28%}
+ .fa-ks2-editable .ks2-clock{left:1%;width:16%;bottom:3%}
+}
+.fa-credit-wrap.fa-credit-ks2{max-width:800px;width:100%;margin:20px auto;text-align:center;box-sizing:border-box}
+.fa-credit-wrap.fa-credit-ks2>.ks2-frame{margin:0 auto!important}
+.fa-credit-wrap.fa-credit-ks2>.fa-original-credit{display:block;color:#a3a3a3;font:400 10px/1.5 "Thasadith",sans-serif;text-align:center;padding:4px 0;opacity:0;transition:opacity .22s ease}
+.fa-credit-wrap.fa-credit-ks2:hover>.fa-original-credit,.fa-credit-wrap.fa-credit-ks2:focus-within>.fa-original-credit{opacity:1}
+@media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-ks2>.fa-original-credit{transition:none}}
