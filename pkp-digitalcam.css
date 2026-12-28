@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800;900&display=swap');
+.pkp-cam-container,.pkp-cam-container *{box-sizing:border-box}
+.pkp-cam-container{
+ width:100%;max-width:640px;margin:24px auto;padding:19px 17px;
+ background:var(--paper,#F7F2E9);color:var(--ink,#262323);border-radius:9px;
+ font:400 16px/1.75 'Bai Jamjuree',sans-serif;text-align:left;container-type:inline-size;
+ overflow:hidden;
+}
+.pkp-cam-container .pkp-cam-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:0 4px 9px;border-bottom:1px solid var(--accent);color:var(--accent);font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.5px}
+.pkp-cam-container .pkp-cam-status,.pkp-cam-container .pkp-cam-date{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.pkp-cam-container .pkp-cam-divider{display:inline-block;width:1px;height:15px;background:var(--accent)}
+.pkp-cam-container .pkp-cam-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:4px;vertical-align:1px;animation:pkp-cam-rec 2.2s ease-in-out infinite}
+@keyframes pkp-cam-rec{0%,100%{opacity:1}50%{opacity:.45}}
+.pkp-cam-container .pkp-cam-battery{position:relative;width:23px;height:12px;border:1px solid currentColor;display:flex;justify-content:space-between;gap:1px;padding:2px}
+.pkp-cam-container .pkp-cam-battery:after{content:'';position:absolute;right:-4px;top:3px;width:2px;height:4px;background:currentColor}
+.pkp-cam-container .pkp-cam-battery i{background:currentColor;flex:1}
+.pkp-cam-container .pkp-cam-hero{margin:15px 0 0;width:100%;aspect-ratio:1.72;overflow:hidden;background:var(--frame);display:block;}
+.pkp-cam-container .pkp-cam-hero img,.pkp-cam-container .pkp-cam-polaroid img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;max-width:none}
+.pkp-cam-container .pkp-cam-identity{position:relative;display:grid;grid-template-columns:36% 1fr;gap:5%;align-items:stretch;padding:0 4px 16px;border-bottom:1px solid var(--accent);}
+.pkp-cam-container .pkp-cam-polaroid{position:relative;z-index:1;align-self:end;margin:-53px 0 0 8px;padding:6px 6px 15px;background:var(--frame);box-shadow:0 5px 9px #0003;transform:rotate(-5deg);}
+.pkp-cam-container .pkp-cam-polaroid img{aspect-ratio:1;object-fit:cover}
+.pkp-cam-container .pkp-cam-details{position:relative;min-width:0;padding:13px 0 0;display:flex;flex-direction:column;justify-content:center}
+.pkp-cam-container .pkp-cam-title{display:block;font:800 39px/.94 'Outfit',sans-serif;font-size:clamp(20px,8.8cqw,55px);letter-spacing:-1.9px;color:var(--accent);margin:2px 14px 0 0;overflow-wrap:break-word}
+.pkp-cam-container .pkp-cam-surname{display:block;color:var(--accent);font:400 37px/.9 'Allura',cursive;font-size:clamp(28px,7cqw,43px);margin:1px 0 11px}
+.pkp-cam-container .pkp-cam-spark{position:absolute;top:9px;right:0;font:400 23px/1 serif;color:var(--accent)}
+.pkp-cam-container .pkp-cam-meta{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap;color:var(--ink);font:500 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.6px}
+.pkp-cam-container .pkp-cam-count{color:var(--accent);border:1px solid currentColor;padding:2px 6px;font-size:10px;white-space:nowrap}
+.pkp-cam-container .pkp-cam-content{padding:17px 5px 22px;overflow-wrap:anywhere;}
+.pkp-cam-container .pkp-cam-content p{margin:0 0 16px}.pkp-cam-container .pkp-cam-content p:last-child{margin-bottom:0}
+.pkp-cam-container .pkp-cam-content :is(b,strong,[style*="font-weight:bold" i],[style*="font-weight: bold" i],[style*="font-weight:bolder" i],[style*="font-weight: bolder" i],[style*="font-weight:700" i],[style*="font-weight: 700" i],[style*="font-weight:800" i],[style*="font-weight: 800" i],[style*="font-weight:900" i],[style*="font-weight: 900" i]){font-weight:700;color:var(--accent,#C10300)!important}
+.pkp-cam-container .pkp-cam-footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--accent);padding:8px 5px 0;color:var(--accent);font:500 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.7px;}
+.pkp-cam-container .pkp-cam-credit{font:700 13px/1.5 'Outfit',sans-serif;letter-spacing:2.5px}
+@container (max-width:360px){
+ .pkp-cam-container .pkp-cam-top{font-size:9px;gap:5px}
+ .pkp-cam-container .pkp-cam-status,.pkp-cam-container .pkp-cam-date{gap:5px}
+ .pkp-cam-container .pkp-cam-battery{width:19px;height:10px}
+ .pkp-cam-container .pkp-cam-identity{gap:4%;padding-bottom:12px}
+ .pkp-cam-container .pkp-cam-polaroid{margin-top:-25px;margin-left:3px;padding:4px 4px 10px}
+ .pkp-cam-container .pkp-cam-title{letter-spacing:-.8px}
+ .pkp-cam-container .pkp-cam-meta{font-size:8px;letter-spacing:.15px}
+ .pkp-cam-container .pkp-cam-count{font-size:8px;padding:1px 4px}
+ .pkp-cam-container .pkp-cam-spark{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){.pkp-cam-container .pkp-cam-dot{animation:none}}
