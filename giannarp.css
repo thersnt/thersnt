@@ -230,13 +230,13 @@
 /* Match the original 680px interior's name composition; scale all title measurements
    against the actual template width, not the browser viewport. */
 .fa-gnrp-editable .gnrp-box{container-type:inline-size}
-.fa-gnrp-editable .gnrp-title-box{position:relative;margin:15px 0 8px;display:block;min-height:129px;min-height:min(129px,18.970588cqw);isolation:isolate;text-align:center}
-.fa-gnrp-editable .gnrp-bg-text{position:absolute;top:-23px;top:calc(-1 * min(23px,3.382353cqw));left:0;right:0;bottom:auto;display:block;margin:0;z-index:-1;font-size:100px;font-size:min(100px,14.705882cqw);letter-spacing:-.08em;-webkit-text-stroke:.05em;line-height:normal;text-align:center;white-space:nowrap;overflow:hidden}
+.fa-gnrp-editable .gnrp-title-box{position:relative;margin:15px 0 8px;display:block;min-height:147px;min-height:min(147px,21.617647cqw);isolation:isolate;text-align:center}
+.fa-gnrp-editable .gnrp-bg-text{position:absolute;top:-10px;top:calc(-1 * min(10px,1.470588cqw));left:0;right:0;bottom:auto;display:block;margin:0;z-index:-1;font-size:100px;font-size:min(100px,14.705882cqw);letter-spacing:-.08em;-webkit-text-stroke:.05em;line-height:normal;text-align:center;white-space:nowrap;overflow:hidden}
 .fa-gnrp-editable .gnrp-txt-box{position:relative;min-width:0;width:100%;padding:17px 12px 0;padding-top:min(17px,2.5cqw)}
 .fa-gnrp-editable .gnrp-text-il{top:auto;align-items:flex-start;max-width:100%;flex-wrap:wrap;overflow-wrap:anywhere}
 .fa-gnrp-editable .gnrp-txt-fl{font-size:65px;font-size:min(65px,9.558824cqw);line-height:normal;margin:0}
 .fa-gnrp-editable .gnrp-txt-sl{font-size:42px;font-size:min(42px,6.176471cqw);letter-spacing:-.07142857em;line-height:normal;max-width:100%;overflow-wrap:anywhere;margin-top:27px;margin-top:min(27px,3.970588cqw)}
-.fa-gnrp-editable .gnrp-txt-tl{margin:-16px 0 0;margin-top:calc(-1 * min(16px,2.352941cqw));font-size:14.4px;font-size:min(14.4px,2.117647cqw);line-height:normal;font-weight:400;letter-spacing:.34722222em;overflow-wrap:anywhere;max-width:100%}
+.fa-gnrp-editable .gnrp-txt-tl{margin:2px 0 0;margin-top:min(2px,.294118cqw);font-size:14.4px;font-size:min(14.4px,2.117647cqw);line-height:normal;font-weight:400;letter-spacing:.34722222em;overflow-wrap:anywhere;max-width:100%}
 .fa-gnrp-editable .gnrp-img-box{padding:0 12px;margin:12px auto 0}
 .fa-gnrp-editable .gnrp-img-long,.fa-gnrp-editable .gnrp-img-short{height:clamp(75px,24vw,150px);min-width:0;background:#c8c8c8}
 .fa-gnrp-editable .gnrp-content{display:block;padding:clamp(14px,6%,42px) clamp(14px,9%,60px);line-height:1.7;overflow-wrap:anywhere;min-height:100px}
