@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+/* Rebuilt from the supplied ROCKSTAR HTML after the old Dropbox file became unavailable. */
+.cardof-bg,.cardof-bg *{box-sizing:border-box}
+.cardof-bg{max-width:680px;width:100%;margin:24px auto;padding:clamp(18px,5%,32px);background:var(--cardof-bg,#383838);color:var(--title,#d3d3d3);border:1px solid var(--cardofbd,#d3d3d3);position:relative;overflow:hidden;font:400 15px/1.75 'Bai Jamjuree',sans-serif;text-align:left;container-type:inline-size}
+.cardof-star{font:600 11px/1.5 'Space Mono',monospace;letter-spacing:2px;text-align:right;border-bottom:1px solid var(--cardofbd);padding:0 0 8px;margin-bottom:13px}
+.cardof-wrapper{margin:0 0 20px}.cardof-title{font:700 clamp(24px,7cqi,46px)/1.03 'Outfit',sans-serif;letter-spacing:-1px;overflow-wrap:anywhere}
+.cardof-quote{font:400 12px/1.5 'Space Mono',monospace;letter-spacing:.7px;margin-top:6px;overflow-wrap:anywhere}
+.cardof-rp{background:var(--rpbox,#d3d3d3);color:var(--text,#383838);border-radius:4px;margin:0 0 15px;padding:clamp(13px,3.5%,24px)}
+.cardof-content{font:400 15px/1.8 'Bai Jamjuree',sans-serif;text-align:justify;overflow-wrap:anywhere;min-height:30px}
+.cardof-content :is(b,strong){font-weight:700;color:var(--accent,var(--text))}
+.cardof-content img{max-width:100%;height:auto}
+.rm-line{border:none;border-top:1px solid currentColor;opacity:.3;margin:17px 0 8px}
+.cardof-remark{font:400 12px/1.6 'Bai Jamjuree',sans-serif;color:var(--text);overflow-wrap:anywhere}
+.card-imbox{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(65px,20cqi,138px);gap:6px}
+.card-imbox>div{min-width:0;min-height:0;overflow:hidden;border:2px solid var(--cardofim);background:#c7c7c7;border-radius:3px}
+.card1{grid-column:span 3;grid-row:span 2}.card2,.card3{grid-column:span 3}.card4,.card5{grid-column:span 3}
+.card-imbox img{display:block;width:100%;height:100%;object-fit:cover}
+.cardof-account{font:500 11px/1.5 'Space Mono',monospace;text-align:right;letter-spacing:1px;margin-top:12px}
+.fa-credit-wrap.fa-credit-rock{box-sizing:border-box;width:100%;max-width:680px;margin:24px auto;text-align:center}
+.fa-credit-wrap.fa-credit-rock>.cardof-bg{margin:0 auto!important}
+.fa-credit-wrap.fa-credit-rock>.fa-original-credit{display:block;font:500 10px/1.5 'Outfit',sans-serif;letter-spacing:.4px;color:#a3a3a3;text-shadow:0 1px 2px #0006;text-align:center;padding:4px 0;opacity:0;transition:opacity .22s ease}
+.fa-credit-wrap.fa-credit-rock:hover>.fa-original-credit,.fa-credit-wrap.fa-credit-rock:focus-within>.fa-original-credit{opacity:1}
+@media(prefers-reduced-motion:reduce){.fa-credit-wrap.fa-credit-rock>.fa-original-credit{transition:none}}
+
