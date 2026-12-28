@@ -235,4 +235,4 @@
 .fa-ks2-editable .ks2-letter::before{content:"";position:absolute;inset:0;z-index:-1;background-image:var(--ks2-paper-image,none);background-size:100% 100%;background-repeat:no-repeat;background-position:center;filter:var(--ks2-paper-filter,none);pointer-events:none}
 .fa-ks2-editable .ks2-letter-inner{position:relative;z-index:1}
 
-.fa-ks2-editable .ks2-letter::before{background-size:var(--ks2-paper-size,100% 100%);background-position:var(--ks2-paper-pos,center)}
+.fa-ks2-editable .ks2-letter::before{inset:var(--ks2-paper-inset,0);background-size:var(--ks2-paper-size,100% 100%);background-position:var(--ks2-paper-pos,center)}
